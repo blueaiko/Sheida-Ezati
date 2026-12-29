@@ -32,7 +32,7 @@ Product features and monetization summarize public descriptions, not financial r
 - **Monetization:** Ads and in-app purchases.
 - **VibeMatch test:** Show two shared favorites and let users correct the match rationale.
 
-[Product](https://play.google.com/store/apps/details?id=enterprises.dating.boo&hl=en_US) · [Further reading](https://boo.world/faq)
+[Product](https://play.google.com/store/apps/details?id=enterprises.dating.boo&hl=en_US)
 
 ### Bumble For Friends
 
@@ -45,7 +45,7 @@ Product features and monetization summarize public descriptions, not financial r
 - **Monetization:** Ads and in-app purchases in the sampled listing.
 - **VibeMatch test:** Offer a choice of activities before asking for a message.
 
-[Product](https://play.google.com/store/apps/details?id=com.bumblebff.app&hl=en_US) · [Further reading](https://support.bumblebff.com/)
+[Product](https://play.google.com/store/apps/details?id=com.bumblebff.app&hl=en_US)
 
 ### Turn Up
 
@@ -71,7 +71,7 @@ Product features and monetization summarize public descriptions, not financial r
 - **Monetization:** In-app purchases.
 - **VibeMatch test:** Test trios only after measuring how often pairs go unanswered.
 
-[Product](https://play.google.com/store/apps/details?id=co.me3app.me3&hl=en_US) · [Further reading](https://www.we3app.com/tribes/)
+[Product](https://play.google.com/store/apps/details?id=co.me3app.me3&hl=en_US)
 
 ### Noobly
 
@@ -97,7 +97,7 @@ Product features and monetization summarize public descriptions, not financial r
 - **Monetization:** Subscription and optional stamps.
 - **VibeMatch test:** Let users state their reply pace without imposing a delay.
 
-[Product](https://play.google.com/store/apps/details?id=com.slowlyapp&hl=en_US) · [Further reading](https://help.slowly.app/hc/en-us/articles/115001835772-When-will-my-penpal-receive-my-letter)
+[Product](https://play.google.com/store/apps/details?id=com.slowlyapp&hl=en_US)
 
 ### Meetup
 
@@ -110,7 +110,7 @@ Product features and monetization summarize public descriptions, not financial r
 - **Monetization:** Organizer subscriptions and paid member features.
 - **VibeMatch test:** Start with asynchronous film clubs before requiring local density.
 
-[Product](https://play.google.com/store/apps/details?id=com.meetup&hl=en_US) · [Further reading](https://help.meetup.com/hc/en-us/articles/48377254200589-Joining-event-chats-and-third-party-messaging-on-Meetup)
+[Product](https://play.google.com/store/apps/details?id=com.meetup&hl=en_US)
 
 ## Adjacent products
 
@@ -125,7 +125,7 @@ Product features and monetization summarize public descriptions, not financial r
 - **Monetization:** Ads, Pro and Patron.
 - **VibeMatch test:** Let users keep a private diary and publish selected picks.
 
-[Product](https://play.google.com/store/apps/details?id=com.letterboxd.letterboxd&hl=en_US) · [Further reading](https://letterboxd.com/about/)
+[Product](https://play.google.com/store/apps/details?id=com.letterboxd.letterboxd&hl=en_US)
 
 ### Musicboard
 
@@ -138,8 +138,7 @@ Product features and monetization summarize public descriptions, not financial r
 - **Monetization:** Ads and in-app purchases.
 - **VibeMatch test:** Offer a one-tap mood tag before a longer note.
 
-[Product](https://play.google.com/store/apps/details?id=com.musicboard&hl=en_US) · [Further reading](https://musicboard.app/privacy)
-
+[Product](https://play.google.com/store/apps/details?id=com.musicboard&hl=en_US)
 ### TasteDive
 
 - **Audience:** People exploring unfamiliar media.
@@ -164,7 +163,7 @@ Product features and monetization summarize public descriptions, not financial r
 - **Monetization:** Nitro and digital goods.
 - **VibeMatch test:** Open one focused room per activity, not a full server.
 
-[Product](https://play.google.com/store/apps/details?id=com.discord&hl=en_US) · [Further reading](https://support.discord.com/hc/en-us/articles/7924992471191-Message-Requests)
+[Product](https://play.google.com/store/apps/details?id=com.discord&hl=en_US)
 
 ### Pinterest
 
@@ -177,7 +176,7 @@ Product features and monetization summarize public descriptions, not financial r
 - **Monetization:** Advertising.
 - **VibeMatch test:** Invite a partner to add one item to a short list.
 
-[Product](https://play.google.com/store/apps/details?id=com.pinterest&hl=en_US) · [Further reading](https://help.pinterest.com/en/article/send-messages)
+[Product](https://play.google.com/store/apps/details?id=com.pinterest&hl=en_US)
 
 ### Spotify
 
@@ -190,8 +189,7 @@ Product features and monetization summarize public descriptions, not financial r
 - **Monetization:** Premium subscriptions and ads.
 - **VibeMatch test:** Preview shared items and allow exclusions.
 
-[Product](https://play.google.com/store/apps/details?id=com.spotify.music&hl=en_US) · [Further reading](https://newsroom.spotify.com/2025-08-26/introducing-messages-an-easier-way-to-share-what-you-love-on-spotify/)
-
+[Product](https://play.google.com/store/apps/details?id=com.spotify.music&hl=en_US)
 ### Duolingo
 
 - **Audience:** Learners who benefit from accountability.
@@ -203,7 +201,7 @@ Product features and monetization summarize public descriptions, not financial r
 - **Monetization:** Ads, subscriptions and in-app purchases.
 - **VibeMatch test:** Try a weekend exchange with no streak penalty.
 
-[Product](https://play.google.com/store/apps/details?id=com.duolingo&hl=en_US) · [Further reading](https://blog.duolingo.com/friends-quests/)
+[Product](https://play.google.com/store/apps/details?id=com.duolingo&hl=en_US)
 
 ### Strava
 
@@ -216,7 +214,7 @@ Product features and monetization summarize public descriptions, not financial r
 - **Monetization:** Paid subscription for advanced tools.
 - **VibeMatch test:** Show recent participation without location or exact timestamps.
 
-[Product](https://play.google.com/store/apps/details?id=com.strava&hl=en_US) · [Further reading](https://support.strava.com/hc/en-us/articles/19255175017997-Messaging-on-Strava)
+[Product](https://play.google.com/store/apps/details?id=com.strava&hl=en_US)
 
 ### Goodreads
 
@@ -229,7 +227,7 @@ Product features and monetization summarize public descriptions, not financial r
 - **Monetization:** Ads and book promotion.
 - **VibeMatch test:** Match on what both people want to read next.
 
-[Product](https://play.google.com/store/apps/details?id=com.goodreads&hl=en_US) · [Further reading](https://help.goodreads.com/s/article/How-do-I-send-a-direct-message-to-another-Goodreads-member)
+[Product](https://play.google.com/store/apps/details?id=com.goodreads&hl=en_US)
 
 ### Last.fm
 
@@ -242,7 +240,7 @@ Product features and monetization summarize public descriptions, not financial r
 - **Monetization:** Ads and Pro.
 - **VibeMatch test:** Require confirmation before imported favorites affect matching.
 
-[Product](https://play.google.com/store/apps/details?id=fm.last.android&hl=en_US) · [Further reading](https://www.last.fm/)
+[Product](https://play.google.com/store/apps/details?id=fm.last.android&hl=en_US)
 
 ## Market snapshot
 
