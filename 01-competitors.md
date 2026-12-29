@@ -1,245 +1,237 @@
-# تحلیل رقبا و الگوهای محصول VibeMatch
+# VibeMatch | Competitive analysis
 
-۳۰ دسامبر ۲۰۲۶ · [تحلیل چت و جایگزین‌ها](./02-chat-models.md)
+[Friendship products](#friendship-products) · [Adjacent products](#adjacent-products) · [Market snapshot](#market-snapshot) · [Messaging study](02-chat-models.md)
 
-**نتیجه برای تیم:** برای اولین تعامل، آزمون موسیقی Turn Up را با پیشنهاد متقابل مقایسه کنید. برای بازگشت کاربری که هنوز دوستی پیدا نکرده، فهرست شخصی Letterboxd الگوی مناسب‌تری از صندوق پیام خالی است.
+## Product decision
 
-فرض کار این است که هدف VibeMatch دوستی غیررمانتیک از راه علایق فرهنگی است. هفت محصول اول از نظر ایجاد ارتباط نزدیک‌ترند؛ بقیه الگوی طراحی‌اند و لزوماً رقیب بازار نیستند. Blend قابلیت Spotify است، نه محصولی مستقل. پیام‌رسان‌هایی که صرفاً برای مثال انتقال مکالمه نام برده شدند در نمونه نیستند.
+**Test whether exchanging recommendations helps strangers become repeat conversation partners.** The working audience is people seeking platonic friendships through music, films and books. Start with one medium so the team can distinguish a poor introduction from a shortage of relevant partners.
 
-قابلیت‌ها و درآمدزایی بر اساس معرفی عمومی محصولات‌اند، نه گزارش مالی. مخاطب، قوت، ضعف و مسیر تجربه کاربری تحلیل طراحی‌اند، نه نتیجه آزمون کاربر. فرصت‌ها پیشنهاد تیمی‌اند. دسترسی در ایران و تفاوت همه نسخه‌ها بررسی نشده است.
+| Decision | Closest references | What to test |
+| --- | --- | --- |
+| Why this person? | Turn Up, Boo | Show a shared favorite instead of a compatibility score. |
+| What do we do first? | Pinterest, Spotify | Exchange one pick each and save both to a private list. |
+| Why return tomorrow? | Letterboxd, Duolingo | Revisit a saved pick and tell the other person what you thought. |
+| What if nobody replies? | TasteDive, Letterboxd | Keep the list useful independently of the match. |
 
-## دوستی، آشنایی و فعالیت مشترک
+**Business implication:** Keep introductions, replies and safety controls free. Test paid collection tools only if people reuse their lists. Charging for more introductions could reward volume over fit.
+
+## How to read the profiles
+
+Product features and monetization summarize public descriptions, not financial results. Audiences, strengths and friction are design interpretations, not user research. Each proposed test is a hypothesis. Availability can vary by version and region; access in Iran was not tested.
+
+## Friendship products
 
 ### Boo
 
-- **قابلیت‌های اصلی:** پروفایل شخصیت، مچ و انجمن علایق
-- **مخاطب هدف:** دوستی یا رابطه عاطفی بر پایه شخصیت
-- **نقطه قوت:** شناخت فراتر از عکس
-- **نقطه ضعف احتمالی:** برچسب شخصیتی ممکن است جای شناخت واقعی را بگیرد
-- **تجربه کاربری:** کاربر از توضیح سازگاری به پروفایل و سپس گفتگو می‌رسد
-- **مدل درآمدی:** تبلیغ و خرید درون‌برنامه‌ای
-- **فرصت برای VibeMatch:** به‌جای درصد سازگاری، دو انتخاب مشترک واقعی نشان دهید
+- **Audience:** People exploring friendship or dating.
+- **Core features:** Personality profiles, interest communities and matching.
+- **UX strength:** A profile gives people more to discuss than a photo.
+- **Friction:** Personality labels can feel like verdicts.
+- **Monetization:** Ads and in-app purchases.
+- **VibeMatch test:** Show two shared favorites and let users correct the match rationale.
 
-[صفحه محصول](https://play.google.com/store/apps/details?id=enterprises.dating.boo&hl=en_US) · [مرجع تکمیلی](https://boo.world/faq)
+[Product](https://play.google.com/store/apps/details?id=enterprises.dating.boo&hl=en_US) · [Further reading](https://boo.world/faq)
 
 ### Bumble For Friends
 
-- **قابلیت‌های اصلی:** پروفایل محلی، مچ دوستی و برنامه جمعی
-- **مخاطب هدف:** تازه‌واردان شهر و افراد دنبال دوستان محلی
-- **نقطه قوت:** قصد غیررمانتیک روشن است
-- **نقطه ضعف احتمالی:** در شهرهای کم‌کاربر انتخاب‌ها زود تمام می‌شوند
-- **تجربه کاربری:** از مرور افراد نزدیک به مچ و قرار گروهی می‌رسد
-- **مدل درآمدی:** تبلیغ و خرید درون‌برنامه‌ای در نسخه بررسی‌شده
-- **فرصت برای VibeMatch:** فیلتر شهر را اختیاری و علایق را مقدم کنید
+- **Audience:** People seeking platonic friends nearby.
+- **Core features:** Friend profiles and social discovery.
+- **UX strength:** Explicit intent reduces ambiguity.
+- **Friction:** A match still leaves someone responsible for starting.
+- **Monetization:** Ads and in-app purchases in the sampled listing.
+- **VibeMatch test:** Offer a choice of activities before asking for a message.
 
-[صفحه محصول](https://play.google.com/store/apps/details?id=com.bumblebff.app&hl=en_US) · [مرجع تکمیلی](https://support.bumblebff.com/)
+[Product](https://play.google.com/store/apps/details?id=com.bumblebff.app&hl=en_US) · [Further reading](https://support.bumblebff.com/)
 
 ### Turn Up
 
-- **قابلیت‌های اصلی:** پروفایل موسیقی، آزمون آهنگ و مچ
-- **مخاطب هدف:** طرفداران موسیقی و همراهان کنسرت
-- **نقطه قوت:** آزمون موسیقی خودش یک تعامل است
-- **نقطه ضعف احتمالی:** شباهت هنرمندان لزوماً به معنای توافق بر سر فعالیت نیست
-- **تجربه کاربری:** کاربر از روی هنرمندان محبوب به آزمون طرف مقابل می‌رسد
-- **مدل درآمدی:** خرید درون‌برنامه‌ای
-- **فرصت برای VibeMatch:** قبل از مچ، امکان پاسخ با یک آهنگ بدهید
+- **Audience:** Music fans seeking friends or dates.
+- **Core features:** Artist preferences, music quizzes and matching.
+- **UX strength:** A quiz doubles as an icebreaker.
+- **Friction:** Recognition tests may exclude casual listeners.
+- **Monetization:** In-app purchases.
+- **VibeMatch test:** Ask for a track that fits a mood, not a correct answer.
 
-[صفحه محصول](https://play.google.com/store/apps/details?id=com.dately&hl=en_US)
+[Product](https://play.google.com/store/apps/details?id=com.dately&hl=en_US)
 
 ### We3
 
-- **قابلیت‌های اصلی:** پرسش‌نامه شخصیت و تشکیل گروه سه‌نفره
-- **مخاطب هدف:** افراد دنبال دوستی در جمع کوچک
-- **نقطه قوت:** فشار آشنایی فقط روی یک نفر نیست
-- **نقطه ضعف احتمالی:** ثبت‌نام طولانی پیش از تشکیل گروه ریزش می‌آورد
-- **تجربه کاربری:** کاربر پرسش‌ها را پاسخ می‌دهد و منتظر تکمیل سه‌نفر می‌ماند
-- **مدل درآمدی:** خرید درون‌برنامه‌ای
-- **فرصت برای VibeMatch:** جمع سه‌نفره را فقط برای کاربران فعال پیشنهاد دهید
+- **Audience:** People who prefer small groups.
+- **Core features:** Compatibility questions and three-person groups.
+- **UX strength:** A third person can share the conversational load.
+- **Friction:** One inactive member can stall the group.
+- **Monetization:** In-app purchases.
+- **VibeMatch test:** Test trios only after measuring how often pairs go unanswered.
 
-[صفحه محصول](https://play.google.com/store/apps/details?id=co.me3app.me3&hl=en_US) · [مرجع تکمیلی](https://www.we3app.com/tribes/)
+[Product](https://play.google.com/store/apps/details?id=co.me3app.me3&hl=en_US) · [Further reading](https://www.we3app.com/tribes/)
 
 ### Noobly
 
-- **قابلیت‌های اصلی:** جست‌وجوی هم‌بازی، سبک بازی، هم‌پوشانی زمانی و لابی
-- **مخاطب هدف:** گیمرهای دنبال هم‌تیمی
-- **نقطه قوت:** سازگاری زمانی را قابل مشاهده می‌کند
-- **نقطه ضعف احتمالی:** ترکیب چند فیلتر تعداد گزینه‌ها را کم می‌کند
-- **تجربه کاربری:** کاربر زمان مشترک را روی پروفایل می‌بیند و وارد لابی می‌شود
-- **مدل درآمدی:** تبلیغ و خرید درون‌برنامه‌ای
-- **فرصت برای VibeMatch:** برای تماشای فیلم فقط بازه‌های آزاد مشترک را نشان دهید
+- **Audience:** Gamers looking for teammates.
+- **Core features:** Game profiles, availability and player discovery.
+- **UX strength:** Shared availability makes a session feasible.
+- **Friction:** Too many filters can empty the pool.
+- **Monetization:** Ads and in-app purchases.
+- **VibeMatch test:** Use broad time windows as preferences rather than hard filters.
 
-[صفحه محصول](https://play.google.com/store/apps/details?id=com.theedo.noobly&hl=en_US)
+[Product](https://play.google.com/store/apps/details?id=com.theedo.noobly&hl=en_US)
 
 ### Slowly
 
-- **قابلیت‌های اصلی:** نامه، تأخیر وابسته به فاصله و تمبر
-- **مخاطب هدف:** علاقه‌مندان مکاتبه و تبادل فرهنگی
-- **نقطه قوت:** برای پاسخ فوری فشار کمتری ایجاد می‌کند
-- **نقطه ضعف احتمالی:** انتظار تا نخستین پاسخ می‌تواند کاربر را منصرف کند
-- **تجربه کاربری:** کاربر نامه می‌نویسد، تمبر انتخاب می‌کند و منتظر تحویل می‌ماند
-- **مدل درآمدی:** اشتراک و خریدهای اختیاری از جمله تمبر
-- **فرصت برای VibeMatch:** ارسال بسته آهنگ و یادداشت کوتاه را آزمایش کنید
+- **Audience:** Pen pals who prefer thoughtful exchanges.
+- **Core features:** Distance-based letter delivery and collectible stamps.
+- **UX strength:** Delayed delivery sets a slower expectation.
+- **Friction:** Waiting can obscure whether someone is interested.
+- **Monetization:** Subscription and optional stamps.
+- **VibeMatch test:** Let users state their reply pace without imposing a delay.
 
-[صفحه محصول](https://play.google.com/store/apps/details?id=com.slowlyapp&hl=en_US) · [مرجع تکمیلی](https://help.slowly.app/hc/en-us/articles/115001835772-When-will-my-penpal-receive-my-letter)
+[Product](https://play.google.com/store/apps/details?id=com.slowlyapp&hl=en_US) · [Further reading](https://help.slowly.app/hc/en-us/articles/115001835772-When-will-my-penpal-receive-my-letter)
 
 ### Meetup
 
-- **قابلیت‌های اصلی:** گروه محلی، تقویم رویداد و ثبت‌نام
-- **مخاطب هدف:** میزبانان و شرکت‌کنندگان فعالیت‌های جمعی
-- **نقطه قوت:** قصد حضور را به یک اقدام مشخص تبدیل می‌کند
-- **نقطه ضعف احتمالی:** ارزش تجربه به کیفیت و تراکم رویدادها وابسته است
-- **تجربه کاربری:** کاربر موضوع و زمان را بررسی می‌کند و حضورش را اعلام می‌کند
-- **مدل درآمدی:** اشتراک برگزارکننده و امکانات پولی اعضا
-- **فرصت برای VibeMatch:** برای شب فیلم ابتدا رأی‌گیری زمان بسازید
+- **Audience:** Local groups and event organizers.
+- **Core features:** Discover groups, RSVP and join events.
+- **UX strength:** A scheduled activity gives strangers a reason to meet.
+- **Friction:** Empty local calendars reduce value.
+- **Monetization:** Organizer subscriptions and paid member features.
+- **VibeMatch test:** Start with asynchronous film clubs before requiring local density.
 
-[صفحه محصول](https://play.google.com/store/apps/details?id=com.meetup&hl=en_US) · [مرجع تکمیلی](https://help.meetup.com/hc/en-us/articles/48377254200589-Joining-event-chats-and-third-party-messaging-on-Meetup)
+[Product](https://play.google.com/store/apps/details?id=com.meetup&hl=en_US) · [Further reading](https://help.meetup.com/hc/en-us/articles/48377254200589-Joining-event-chats-and-third-party-messaging-on-Meetup)
 
-## الگوهای کشف محتوا و تعامل اجتماعی
+## Adjacent products
 
 ### Letterboxd
 
-- **قابلیت‌های اصلی:** دفتر فیلم، نقد، امتیاز و فهرست
-- **مخاطب هدف:** فیلم‌دوستان و منتقدان آماتور
-- **نقطه قوت:** حتی کاربر تنها هم آرشیو شخصی دارد
-- **نقطه ضعف احتمالی:** محبوبیت نقدها می‌تواند صدای تازه‌واردان را بپوشاند
-- **تجربه کاربری:** ثبت فیلم به خواندن نقد و دنبال‌کردن نویسنده می‌رسد
-- **مدل درآمدی:** تبلیغ و اشتراک Pro و Patron
-- **فرصت برای VibeMatch:** فهرست «فیلم‌هایی که من را معرفی می‌کنند» بسازید
+- **Audience:** Film enthusiasts.
+- **Core features:** Film diaries, ratings, lists and reviews.
+- **UX strength:** A personal log remains useful without replies.
+- **Friction:** Public ratings can encourage self-presentation.
+- **Monetization:** Ads, Pro and Patron.
+- **VibeMatch test:** Let users keep a private diary and publish selected picks.
 
-[صفحه محصول](https://play.google.com/store/apps/details?id=com.letterboxd.letterboxd&hl=en_US) · [مرجع تکمیلی](https://letterboxd.com/about/)
+[Product](https://play.google.com/store/apps/details?id=com.letterboxd.letterboxd&hl=en_US) · [Further reading](https://letterboxd.com/about/)
 
 ### Musicboard
 
-- **قابلیت‌های اصلی:** ثبت آلبوم، نقد، رتبه‌بندی و فهرست
-- **مخاطب هدف:** شنوندگان پیگیر موسیقی
-- **نقطه قوت:** تاریخچه سلیقه به مرور ساخته می‌شود
-- **نقطه ضعف احتمالی:** ثبت دستی برای شنونده عادی سنگین است
-- **تجربه کاربری:** شنونده آلبوم را ثبت می‌کند و نقدهای دیگران را می‌خواند
-- **مدل درآمدی:** تبلیغ و خرید درون‌برنامه‌ای
-- **فرصت برای VibeMatch:** سه آلبوم منتخب را به معرفی کوتاه وصل کنید
+- **Audience:** Music reviewers and collectors.
+- **Core features:** Album ratings, reviews and lists.
+- **UX strength:** Past reviews reveal how tastes evolve.
+- **Friction:** Writing a review is a high first step.
+- **Monetization:** Ads and in-app purchases.
+- **VibeMatch test:** Offer a one-tap mood tag before a longer note.
 
-[صفحه محصول](https://play.google.com/store/apps/details?id=com.musicboard&hl=en_US) · [مرجع تکمیلی](https://musicboard.app/privacy)
+[Product](https://play.google.com/store/apps/details?id=com.musicboard&hl=en_US) · [Further reading](https://musicboard.app/privacy)
 
 ### TasteDive
 
-- **قابلیت‌های اصلی:** پیشنهاد میان موسیقی، فیلم، کتاب و سایر حوزه‌ها
-- **مخاطب هدف:** کاربران دنبال کشف محتوای مشابه
-- **نقطه قوت:** بدون شبکه دوستان هم پیشنهاد می‌دهد
-- **نقطه ضعف احتمالی:** کشف محتوا ممکن است به آشنایی با افراد نرسد
-- **تجربه کاربری:** کاربر یک اثر را جست‌وجو می‌کند و به آثار مشابه و فهرست‌ها می‌رسد
-- **مدل درآمدی:** مدل درآمد مستقیم مصرف‌کننده در منابع بررسی‌شده روشن نیست
-- **فرصت برای VibeMatch:** هنگام نبود مچ، پیشنهاد میان‌رسانه‌ای بدهید
+- **Audience:** People exploring unfamiliar media.
+- **Core features:** Related recommendations across media categories.
+- **UX strength:** One favorite can lead to discoveries in another format.
+- **Friction:** A relevant recommendation does not establish social intent.
+- **Monetization:** Consumer monetization unclear.
+- **VibeMatch test:** Ask whether the person wants more picks or a partner.
 
-[صفحه محصول](https://tastedive.com/)
+[Product](https://tastedive.com/)
 
 ### Discord
 
-- **قابلیت‌های اصلی:** سرور، کانال متنی و صوتی، رشته گفتگو و نقش‌ها
-- **مخاطب هدف:** جامعه‌های آنلاین و گروه‌های بازی
-- **نقطه قوت:** چند موضوع هم‌زمان از هم جدا می‌مانند
-- **نقطه ضعف احتمالی:** تعداد کانال‌ها برای تازه‌وارد زیاد است
-- **تجربه کاربری:** کاربر وارد سرور می‌شود، کانال را انتخاب می‌کند و با واکنش مشارکت می‌کند
-- **مدل درآمدی:** اشتراک Nitro و فروش اقلام دیجیتال
-- **فرصت برای VibeMatch:** در شروع فقط یک بحث برای هر موضوع بسازید
+- **Audience:** Interest communities.
+- **Core features:** Servers, topic channels, voice and direct messages.
+- **UX strength:** Separate rooms keep topics distinct.
+- **Friction:** Large communities can overwhelm newcomers.
+- **Monetization:** Nitro and digital goods.
+- **VibeMatch test:** Open one focused room per activity, not a full server.
 
-[صفحه محصول](https://play.google.com/store/apps/details?id=com.discord&hl=en_US) · [مرجع تکمیلی](https://support.discord.com/hc/en-us/articles/7924992471191-Message-Requests)
+[Product](https://play.google.com/store/apps/details?id=com.discord&hl=en_US) · [Further reading](https://support.discord.com/hc/en-us/articles/7924992471191-Message-Requests)
 
 ### Pinterest
 
-- **قابلیت‌های اصلی:** کشف بصری، ذخیره پین و برد مشترک
-- **مخاطب هدف:** افراد دنبال ایده و برنامه‌ریزی بصری
-- **نقطه قوت:** ذخیره محتوا هم برای فرد و هم برای گروه ارزش دارد
-- **نقطه ضعف احتمالی:** ذخیره زیاد الزاماً به شناخت افراد نمی‌رسد
-- **تجربه کاربری:** کاربر پین را ذخیره می‌کند و برای یک نفر می‌فرستد
-- **مدل درآمدی:** عمدتاً تبلیغات
-- **فرصت برای VibeMatch:** برد دونفره برای انتخاب مقصد یا فیلم بسازید
+- **Audience:** Visual planners and collectors.
+- **Core features:** Save Pins and organize shared boards.
+- **UX strength:** Saving is useful alone and with others.
+- **Friction:** Passive collecting may never become reciprocal.
+- **Monetization:** Advertising.
+- **VibeMatch test:** Invite a partner to add one item to a short list.
 
-[صفحه محصول](https://play.google.com/store/apps/details?id=com.pinterest&hl=en_US) · [مرجع تکمیلی](https://help.pinterest.com/en/article/send-messages)
+[Product](https://play.google.com/store/apps/details?id=com.pinterest&hl=en_US) · [Further reading](https://help.pinterest.com/en/article/send-messages)
 
 ### Spotify
 
-- **قابلیت‌های اصلی:** پخش موسیقی، پیشنهاد شخصی و پلی‌لیست Blend
-- **مخاطب هدف:** شنوندگان فردی و دوستان موسیقی‌دوست
-- **نقطه قوت:** Blend از عادت شنیدن خروجی مشترک می‌سازد
-- **نقطه ضعف احتمالی:** پیشنهاد خودکار ممکن است سلیقه لحظه‌ای را اشتباه تفسیر کند
-- **تجربه کاربری:** کاربر دعوت را می‌پذیرد و ترکیب سلیقه‌ها را می‌شنود
-- **مدل درآمدی:** اشتراک Premium و تبلیغات
-- **فرصت برای VibeMatch:** از انتخاب‌های تأییدشده دو نفر فهرست کوتاه مشترک بسازید
+- **Audience:** Music listeners and existing friends.
+- **Core features:** Blend playlists and music sharing.
+- **UX strength:** Listening history creates a shared playlist with little effort.
+- **Friction:** Automated choices can reveal unwanted preferences.
+- **Monetization:** Premium subscriptions and ads.
+- **VibeMatch test:** Preview shared items and allow exclusions.
 
-[صفحه محصول](https://play.google.com/store/apps/details?id=com.spotify.music&hl=en_US) · [مرجع تکمیلی](https://newsroom.spotify.com/2025-08-26/introducing-messages-an-easier-way-to-share-what-you-love-on-spotify/)
+[Product](https://play.google.com/store/apps/details?id=com.spotify.music&hl=en_US) · [Further reading](https://newsroom.spotify.com/2025-08-26/introducing-messages-an-easier-way-to-share-what-you-love-on-spotify/)
 
 ### Duolingo
 
-- **قابلیت‌های اصلی:** درس کوتاه، زنجیره روزانه و مأموریت دوستانه
-- **مخاطب هدف:** زبان‌آموزان علاقه‌مند به تمرین روزانه
-- **نقطه قوت:** پیشرفت فردی به هدف مشترک وصل می‌شود
-- **نقطه ضعف احتمالی:** حفظ زنجیره ممکن است مهم‌تر از یادگیری شود
-- **تجربه کاربری:** دو دوست با تمرین جداگانه به هدف هفتگی می‌رسند
-- **مدل درآمدی:** تبلیغات، اشتراک و خرید درون‌برنامه‌ای
-- **فرصت برای VibeMatch:** چالش اختیاری مبادله پیشنهاد هفتگی بسازید
+- **Audience:** Learners who benefit from accountability.
+- **Core features:** Short lessons, streaks and Friends Quests.
+- **UX strength:** Separate efforts contribute to one goal.
+- **Friction:** Uneven participation can create guilt.
+- **Monetization:** Ads, subscriptions and in-app purchases.
+- **VibeMatch test:** Try a weekend exchange with no streak penalty.
 
-[صفحه محصول](https://play.google.com/store/apps/details?id=com.duolingo&hl=en_US) · [مرجع تکمیلی](https://blog.duolingo.com/friends-quests/)
+[Product](https://play.google.com/store/apps/details?id=com.duolingo&hl=en_US) · [Further reading](https://blog.duolingo.com/friends-quests/)
 
 ### Strava
 
-- **قابلیت‌های اصلی:** ثبت ورزش، فید، باشگاه و چالش
-- **مخاطب هدف:** ورزشکاران تفریحی و جدی
-- **نقطه قوت:** فعالیت واقعی مبنای شناخت است
-- **نقطه ضعف احتمالی:** انتشار مسیر می‌تواند اطلاعات مکانی را آشکار کند
-- **تجربه کاربری:** ورزشکار فعالیت را ثبت می‌کند و از دوستان تشویق می‌گیرد
-- **مدل درآمدی:** اشتراک امکانات تحلیلی
-- **فرصت برای VibeMatch:** فعالیت مشترک را بدون نشانی دقیق نمایش دهید
+- **Audience:** Athletes and training partners.
+- **Core features:** Activity logs, clubs and social feedback.
+- **UX strength:** Repeated activity signals ongoing commitment.
+- **Friction:** Detailed logs can expose sensitive routines.
+- **Monetization:** Paid subscription for advanced tools.
+- **VibeMatch test:** Show recent participation without location or exact timestamps.
 
-[صفحه محصول](https://play.google.com/store/apps/details?id=com.strava&hl=en_US) · [مرجع تکمیلی](https://support.strava.com/hc/en-us/articles/19255175017997-Messaging-on-Strava)
+[Product](https://play.google.com/store/apps/details?id=com.strava&hl=en_US) · [Further reading](https://support.strava.com/hc/en-us/articles/19255175017997-Messaging-on-Strava)
 
 ### Goodreads
 
-- **قابلیت‌های اصلی:** قفسه، نقد، هدف مطالعه و گروه کتاب
-- **مخاطب هدف:** کتاب‌خوان‌ها و باشگاه‌های مطالعه
-- **نقطه قوت:** کتابخانه هم ابزار شخصی است هم معرف فرد
-- **نقطه ضعف احتمالی:** نگهداری قفسه به ثبت مستمر نیاز دارد
-- **تجربه کاربری:** کاربر کتاب را به قفسه اضافه می‌کند و از فعالیت دوستان پیشنهاد می‌گیرد
-- **مدل درآمدی:** تبلیغات و خدمات ترویج کتاب
-- **فرصت برای VibeMatch:** قفسه مشترک «بعدی چی بخوانیم؟» بسازید
+- **Audience:** Readers organizing a library.
+- **Core features:** Shelves, reviews and reading groups.
+- **UX strength:** A shelf shows both past taste and future intent.
+- **Friction:** Long reading cycles can slow feedback.
+- **Monetization:** Ads and book promotion.
+- **VibeMatch test:** Match on what both people want to read next.
 
-[صفحه محصول](https://play.google.com/store/apps/details?id=com.goodreads&hl=en_US) · [مرجع تکمیلی](https://help.goodreads.com/s/article/How-do-I-send-a-direct-message-to-another-Goodreads-member)
+[Product](https://play.google.com/store/apps/details?id=com.goodreads&hl=en_US) · [Further reading](https://help.goodreads.com/s/article/How-do-I-send-a-direct-message-to-another-Goodreads-member)
 
 ### Last.fm
 
-- **قابلیت‌های اصلی:** ثبت خودکار شنیدن، آمار و مقایسه سلیقه
-- **مخاطب هدف:** علاقه‌مندان تاریخچه شنیدن
-- **نقطه قوت:** شناخت سلیقه به خوداظهاری محدود نیست
-- **نقطه ضعف احتمالی:** خطای همگام‌سازی تصویر سلیقه را مخدوش می‌کند
-- **تجربه کاربری:** پس از اتصال پخش‌کننده، تاریخچه و هنرمندان مشترک دیده می‌شوند
-- **مدل درآمدی:** تبلیغ و اشتراک Pro
-- **فرصت برای VibeMatch:** قبل از نمایش تاریخچه، انتخاب دستی موارد مجاز بدهید
+- **Audience:** Listeners interested in their music history.
+- **Core features:** Listening logs, charts and taste comparisons.
+- **UX strength:** Behavior reveals favorites people might forget to list.
+- **Friction:** Background listening can distort identity.
+- **Monetization:** Ads and Pro.
+- **VibeMatch test:** Require confirmation before imported favorites affect matching.
 
-[صفحه محصول](https://play.google.com/store/apps/details?id=fm.last.android&hl=en_US) · [مرجع تکمیلی](https://www.last.fm/)
+[Product](https://play.google.com/store/apps/details?id=fm.last.android&hl=en_US) · [Further reading](https://www.last.fm/)
 
-## جمع‌بندی آماری و محبوبیت
+## Market snapshot
 
-**دامنه نصب:** میان نمونه‌های نزدیک، Boo و Meetup هر دو از مرز ۱۰ میلیون دانلود اندروید عبور کرده‌اند. آستانه منتشرشده برای تعیین رتبه دقیق این دو کافی نیست. **رضایت اعلام‌شده:** در همین زیرگروه Slowly با ۴٫۵ بالاترین میانگین را دارد. در کل نمونه، Duolingo با ۴٫۸ بالاترین امتیاز و با ۵۳٫۱ میلیون نظر بزرگ‌ترین حجم بازخورد را دارد؛ این برتری در آموزش زبان، شواهدی برای موفقیت در دوست‌یابی نیست.
+Google Play figures from the original research notes, ordered by download band. The capture date was not recorded; refresh the linked listings before using these figures externally. Downloads are cumulative Android thresholds, not active users or market share. Ratings and review counts can vary by region and date. A dash means no comparable figure was collected.
 
-**کاربران چه چیزی را پسندیده‌اند؟** در نظرات قابل مشاهده فروشگاه، کاربران Slowly از یافتن دوست در کشورهای دیگر از راه نامه، یک کاربر Musicboard از ثبت و رتبه‌بندی روزانه و یک کاربر Strava از اشتراک رکاب‌زنی با دوستان گفته‌اند. در مقابل، نمونه‌هایی از نقد هزینه در Boo و کمبود گزینه محلی در Bumble For Friends دیده می‌شود. این نمونه‌های محدود نماینده همه کاربران نیستند. ستون آخر جدول توضیح احتمالی جذابیت است؛ علت آماری محبوبیت یا سهم هر ویژگی از نصب‌ها مشخص نیست.
+| Product and source | Downloads | Rating / 5 | Reviews | Possible appeal, not a measured driver |
+| --- | ---: | ---: | ---: | --- |
+| [Duolingo](https://play.google.com/store/apps/details?id=com.duolingo&hl=en_US) | `1B+` | 4.8 | `53.1M` | Separate efforts contribute to one goal |
+| [Spotify](https://play.google.com/store/apps/details?id=com.spotify.music&hl=en_US) | `1B+` | 4.3 | `36.8M` | Listening history creates a shared playlist with little effort |
+| [Pinterest](https://play.google.com/store/apps/details?id=com.pinterest&hl=en_US) | `1B+` | 4.2 | `11.8M` | Saving is useful alone and with others |
+| [Discord](https://play.google.com/store/apps/details?id=com.discord&hl=en_US) | `500M+` | 4.3 | `7.21M` | Separate rooms keep topics distinct |
+| [Strava](https://play.google.com/store/apps/details?id=com.strava&hl=en_US) | `100M+` | 4.6 | `1.24M` | Repeated activity signals ongoing commitment |
+| [Boo](https://play.google.com/store/apps/details?id=enterprises.dating.boo&hl=en_US) | `10M+` | 3.9 | `3.57M` | A profile gives people more to discuss than a photo |
+| [Meetup](https://play.google.com/store/apps/details?id=com.meetup&hl=en_US) | `10M+` | 3.9 | `237K` | A scheduled activity gives strangers a reason to meet |
+| [Goodreads](https://play.google.com/store/apps/details?id=com.goodreads&hl=en_US) | `10M+` | 4.6 | `234K` | A shelf shows both past taste and future intent |
+| [Letterboxd](https://play.google.com/store/apps/details?id=com.letterboxd.letterboxd&hl=en_US) | `10M+` | 3.3 | `35.6K` | A personal log remains useful without replies |
+| [Slowly](https://play.google.com/store/apps/details?id=com.slowlyapp&hl=en_US) | `5M+` | 4.5 | `187K` | Delayed delivery sets a slower expectation |
+| [Last.fm](https://play.google.com/store/apps/details?id=fm.last.android&hl=en_US) | `5M+` | 2.3 | `90.6K` | Behavior reveals favorites people might forget to list |
+| [Turn Up](https://play.google.com/store/apps/details?id=com.dately&hl=en_US) | `1M+` | 3.6 | `27.5K` | A quiz doubles as an icebreaker |
+| [Bumble For Friends](https://play.google.com/store/apps/details?id=com.bumblebff.app&hl=en_US) | `1M+` | 2.6 | `8.34K` | Explicit intent reduces ambiguity |
+| [We3](https://play.google.com/store/apps/details?id=co.me3app.me3&hl=en_US) | `500K+` | 3.6 | `9.42K` | A third person can share the conversational load |
+| [Noobly](https://play.google.com/store/apps/details?id=com.theedo.noobly&hl=en_US) | `500K+` | 4.4 | `7K` | Shared availability makes a session feasible |
+| [Musicboard](https://play.google.com/store/apps/details?id=com.musicboard&hl=en_US) | `100K+` | 4.6 | `6.41K` | Past reviews reveal how tastes evolve |
+| [TasteDive](https://tastedive.com/) | `—` | — | `—` | One favorite can lead to discoveries in another format |
 
-**روش خواندن:** اعداد از بالای صفحه Google Play انگلیسی پیوندشده در هر ردیف، در تاریخ تهیه سند ثبت شده‌اند. امتیاز از ۵، تعداد نظر گرد شده و دانلود حد پایین تجمعی است، نه کاربر فعال. K هزار، M میلیون و B میلیارد است. ترتیب بر اساس آستانه دانلود و سپس تعداد نظر است. داده فروشگاه ممکن است با منطقه، دستگاه یا زمان تغییر کند. آمار BFF فقط برای `com.bumblebff.app` است، نه Bumble Dating یا نسخه منتشرشده توسط Geneva. برای TasteDive عدد هم‌سنخ پیدا نشد؛ خط تیره صفر نیست.
-
-| محصول و منبع | دانلود اندروید | امتیاز | تعداد نظر | ویژگی جذاب احتمالی |
-|---|---:|---:|---:|---|
-| [Duolingo](https://play.google.com/store/apps/details?id=com.duolingo&hl=en_US) | `1B+` | 4.8 | `53.1M` | پیشرفت فردی به هدف مشترک وصل می‌شود |
-| [Spotify](https://play.google.com/store/apps/details?id=com.spotify.music&hl=en_US) | `1B+` | 4.3 | `36.8M` | Blend از عادت شنیدن خروجی مشترک می‌سازد |
-| [Pinterest](https://play.google.com/store/apps/details?id=com.pinterest&hl=en_US) | `1B+` | 4.2 | `11.8M` | ذخیره محتوا هم برای فرد و هم برای گروه ارزش دارد |
-| [Discord](https://play.google.com/store/apps/details?id=com.discord&hl=en_US) | `500M+` | 4.3 | `7.21M` | چند موضوع هم‌زمان از هم جدا می‌مانند |
-| [Strava](https://play.google.com/store/apps/details?id=com.strava&hl=en_US) | `100M+` | 4.6 | `1.24M` | فعالیت واقعی مبنای شناخت است |
-| [Boo](https://play.google.com/store/apps/details?id=enterprises.dating.boo&hl=en_US) | `10M+` | 3.9 | `3.57M` | شناخت فراتر از عکس |
-| [Meetup](https://play.google.com/store/apps/details?id=com.meetup&hl=en_US) | `10M+` | 3.9 | `237K` | قصد حضور را به یک اقدام مشخص تبدیل می‌کند |
-| [Goodreads](https://play.google.com/store/apps/details?id=com.goodreads&hl=en_US) | `10M+` | 4.6 | `234K` | کتابخانه هم ابزار شخصی است هم معرف فرد |
-| [Letterboxd](https://play.google.com/store/apps/details?id=com.letterboxd.letterboxd&hl=en_US) | `10M+` | 3.3 | `35.6K` | حتی کاربر تنها هم آرشیو شخصی دارد |
-| [Slowly](https://play.google.com/store/apps/details?id=com.slowlyapp&hl=en_US) | `5M+` | 4.5 | `187K` | برای پاسخ فوری فشار کمتری ایجاد می‌کند |
-| [Last.fm](https://play.google.com/store/apps/details?id=fm.last.android&hl=en_US) | `5M+` | 2.3 | `90.6K` | شناخت سلیقه به خوداظهاری محدود نیست |
-| [Turn Up](https://play.google.com/store/apps/details?id=com.dately&hl=en_US) | `1M+` | 3.6 | `27.5K` | آزمون موسیقی خودش یک تعامل است |
-| [Bumble For Friends](https://play.google.com/store/apps/details?id=com.bumblebff.app&hl=en_US) | `1M+` | 2.6 | `8.34K` | قصد غیررمانتیک روشن است |
-| [We3](https://play.google.com/store/apps/details?id=co.me3app.me3&hl=en_US) | `500K+` | 3.6 | `9.42K` | فشار آشنایی فقط روی یک نفر نیست |
-| [Noobly](https://play.google.com/store/apps/details?id=com.theedo.noobly&hl=en_US) | `500K+` | 4.4 | `7K` | سازگاری زمانی را قابل مشاهده می‌کند |
-| [Musicboard](https://play.google.com/store/apps/details?id=com.musicboard&hl=en_US) | `100K+` | 4.6 | `6.41K` | تاریخچه سلیقه به مرور ساخته می‌شود |
-| [TasteDive](https://tastedive.com/) | `—` | — | `—` | بدون شبکه دوستان هم پیشنهاد می‌دهد |
+**Interpretation:** Spotify and Duolingo have broad utility unrelated to meeting strangers. Their reach says little about demand for friendship matching. Turn Up is a closer reference for the first interaction; Letterboxd is a better reference for what remains valuable when a partner disappears. Neither store ratings nor download bands establish which feature caused adoption.

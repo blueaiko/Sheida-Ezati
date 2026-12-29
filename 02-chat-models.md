@@ -1,189 +1,69 @@
-# چت و مسیرهای جایگزین آشنایی در VibeMatch
+# VibeMatch | Chat and alternatives
 
-۳۰ دسامبر ۲۰۲۶ · [مقایسه رقبا و آمار محبوبیت](./01-competitors.md)
+[Competitive analysis](01-competitors.md) · [Messaging paths](#messaging-paths) · [Alternatives](#alternatives) · [Pilot design](#pilot-design)
 
-**معیار:** چت یعنی امکان تبادل آزاد پیام متنی میان کاربران در گفتگوی خصوصی یا اتاق گروهی، بدون تأخیر عمدی. کامنت عمومی، واکنش آماده و گفتگو با هوش مصنوعی چت بین کاربران نیستند. وجود قابلیت در یک نسخه مستند کافی است؛ الزامی نیست که همه کاربران به آن دسترسی داشته باشند.
+## Recommendation
 
-از ۱۷ محصول، برای ۱۱ مورد چت مستند است. در شش مورد دیگر، مسیر بدون چت فوری بررسی شده است. **این به معنای اثبات نبود چت در هر شش محصول نیست:** Slowly نامه خصوصی دارد؛ وضعیت TasteDive و چت در اپ اندروید Last.fm قطعی نیست. برای Letterboxd و Duolingo طبقه‌بندی بر اساس مسیرهای رسمی معرفی‌شده است. راهنمای فعلی Goodreads صراحتاً پیام فردی را ناموجود می‌داند. افزونه‌های غیررسمی مبنا نیستند.
+Start with a **two-way recommendation exchange**. Test whether optional free-text chat adds enough repeat interaction to justify the moderation work. Do not assume that more messages mean better friendships.
 
-قابلیت‌ها با منابع هر بخش قابل پیگیری‌اند. قوت‌ها و ریسک‌ها برداشت طراحی‌اند، نه نتایج سنجش رفتار کاربران. به‌ویژه وضعیت پیام‌رسانی ممکن است با سن، نسخه و بازار تغییر کند.
+### Example: a film exchange
 
-## گروه اول: دارای چت
+1. **Explain the match.** “You both saved *Arrival*. Want to swap quiet science-fiction films?” Either person can pass privately.
+2. **Exchange picks.** Each person chooses one title. Reveal both once each has contributed. If the other person does not respond, keep the first pick in its owner's library.
+3. **Invite a response.** Offer “Already seen it”, “Saved for later” and “Send another”. Only an explicit reply notifies the partner.
+4. **Offer a choice.** Continue swapping, leave the exchange, or request chat in the chat-enabled variant. Open the thread only after both opt in.
 
-Boo، Bumble For Friends، Turn Up، We3، Noobly، Meetup، Discord، Pinterest، Musicboard، Spotify، Strava
+### Classification
 
-### Boo
+A messaging path allows free-form conversation between users or within a group. It need not be synchronous. The alternative paths below can work without an open chat thread. These are **interaction patterns, not mutually exclusive app categories**. A privacy notice is weaker evidence than a feature guide; unverified capabilities are marked explicitly.
 
-- **سازوکار چت:** چت پس از مچ و ترجمه پیام
-- **قوت:** ترجمه، ارتباط میان دو زبان را آسان می‌کند
-- **ریسک:** هدف دوستی و آشنایی عاطفی ممکن است اشتباه برداشت شود
-- **کاربرد برای VibeMatch:** نیت ارتباط را قبل از پیام نشان دهید
+## Messaging paths
 
-[صفحه محصول](https://play.google.com/store/apps/details?id=enterprises.dating.boo&hl=en_US) · [مرجع تکمیلی](https://boo.world/faq)
+| Product | Interaction | Design implication for VibeMatch |
+| --- | --- | --- |
+| [Boo](https://boo.world/faq) | Profile-based chat | Keep the shared interest visible above the thread so the opener feels personal. |
+| [Bumble For Friends](https://support.bumblebff.com/) | Friend conversations | Ask both people to choose a topic privately, then reveal the overlap. |
+| [Turn Up](https://play.google.com/store/apps/details?id=com.dately&hl=en_US) | Music-based introductions | Attach a playable or linked pick to the opener; provide a text fallback. |
+| [We3](https://www.we3app.com/tribes/) | Trio chat | Give each member a turn to suggest a film; allow a pass without explanation. |
+| [Noobly](https://play.google.com/store/apps/details?id=com.theedo.noobly&hl=en_US) | Player coordination | Offer an optional viewing window without exposing a detailed schedule. |
+| [Meetup](https://help.meetup.com/hc/en-us/articles/48377254200589-Joining-event-chats-and-third-party-messaging-on-Meetup) | Event chat | Limit discussion to participants and state when the room closes. |
+| [Discord](https://support.discord.com/hc/en-us/articles/7924992471191-Message-Requests) | Channels and message requests | Keep unsolicited requests outside the main inbox and make declining silent. |
+| [Pinterest](https://help.pinterest.com/en/article/send-messages) | Pin sharing and messages | Send a specific item with a choice: save, suggest another, or pass. |
+| [Spotify](https://newsroom.spotify.com/2025-08-26/introducing-messages-an-easier-way-to-share-what-you-love-on-spotify/) | Messages and content sharing | Separate reactions from invitations to chat. Check account and market eligibility. |
+| [Strava](https://support.strava.com/hc/en-us/articles/19255175017997-Messaging-on-Strava) | Activity sharing and messaging | Let users restrict who can contact them independently of profile visibility. |
+| [Goodreads](https://help.goodreads.com/s/article/How-do-I-send-a-direct-message-to-another-Goodreads-member) | Direct messages | Treat a shared shelf as context, not permission to contact someone. |
+| [Musicboard](https://musicboard.app/privacy) | Private messaging referenced in privacy materials | Use a review as optional context. Verify current inbox access before treating this as a chat benchmark. |
 
-### Bumble For Friends
+## Alternatives
 
-- **سازوکار چت:** چت خصوصی و مسیرهای گفتگو در گروه، بسته به نسخه
-- **قوت:** جمع کوچک جایگزینی برای اولین پیام دونفره است
-- **ریسک:** ورود به جمعی که از قبل شکل گرفته سخت است
-- **کاربرد برای VibeMatch:** موضوع معرفی مشترک برای اعضای تازه بسازید
+| Product | Interaction | Design implication for VibeMatch |
+| --- | --- | --- |
+| [Letterboxd](https://letterboxd.com/about/) | Review comments | Thread discussion under a film and mark spoilers. A public comment is not consent to a DM. |
+| [Goodreads](https://help.goodreads.com/s/article/How-do-I-send-a-direct-message-to-another-Goodreads-member) | Shelf and group discussion | Offer chapter checkpoints for spoiler-safe replies. Goodreads also supports direct messages. |
+| [Duolingo](https://blog.duolingo.com/friends-quests/) | Friends Quests | Show progress toward a joint goal without ranking partners. A nudge is not free text. |
+| [Slowly](https://help.slowly.app/hc/en-us/articles/115001835772-When-will-my-penpal-receive-my-letter) | Delayed letters | Show an expected response window rather than an online indicator. Letters are private free text, not live chat. |
+| [Last.fm](https://www.last.fm/) | Listening comparisons | Ask which shared artist still matters. Current private messaging was not verified. |
+| [TasteDive](https://tastedive.com/) | Recommendation browsing | Offer a book-to-film swap. Messaging availability is unverified; discovery works independently. |
 
-[صفحه محصول](https://play.google.com/store/apps/details?id=com.bumblebff.app&hl=en_US) · [مرجع تکمیلی](https://support.bumblebff.com/)
+## Pilot design
 
-### Turn Up
+**Question:** After a completed swap, does offering optional chat increase repeat interaction compared with structured exchanges alone?
 
-- **سازوکار چت:** پیام مستقیم، لایک یا آزمون موسیقی
-- **قوت:** کاربر می‌تواند با پاسخ به آزمون سر صحبت را باز کند
-- **ریسک:** پیام پیش از علاقه متقابل ممکن است ناخواسته باشد
-- **کاربرد برای VibeMatch:** قبل از پذیرش فقط یک کارت آهنگ مجاز باشد
+| Variant | Experience after the first swap | Main risk |
+| --- | --- | --- |
+| A — Structured only | More swaps, shared list and preset replies | Partners may want to explain their choices. |
+| B — Optional chat | Everything in A plus mutual opt-in to free text | Unwanted contact or pressure to reply. |
 
-[صفحه محصول](https://play.google.com/store/apps/details?id=com.dately&hl=en_US)
+Randomize pairs immediately after their first completed swap. Enroll each participant in only one pilot pair. Keep matching, prompts and notifications identical. Analyze everyone as assigned, including pairs who never enable chat.
 
-### We3
+### Measurement
 
-- **سازوکار چت:** چت گروه سه‌نفره پس از تشکیل گروه
-- **قوت:** نفر سوم می‌تواند سکوت را بشکند
-- **ریسک:** نپذیرفتن دعوت توسط اعضا شروع را متوقف می‌کند
-- **کاربرد برای VibeMatch:** برای دعوت بی‌پاسخ جایگزین و زمان انقضا تعیین کنید
+- **Primary outcome:** Share of randomized pairs where both members contribute on at least two distinct UTC dates in the seven days after assignment. Exclude the initial swap. Count sent recommendations, explicit replies and chat messages, not views, private saves or automated notifications.
+- **Before assignment:** Track completed first swaps divided by accepted introductions. A low rate points to a problem that this chat experiment cannot resolve.
+- **Diagnostics:** Compare time to the next reciprocal exchange, mutual chat opt-in and the share of pairs with only one active member. Ask both partners privately whether they would interact again.
+- **Safety:** Track blocks, reports and unwanted-contact survey responses per assigned pair. Review severe incidents immediately. Provide mute, block, report and exit in both variants. Blocking must stop further contact and rematching.
+- **Privacy:** Log pseudonymous pair ID, variant, actor, event type and time. Keep message bodies out of analytics.
 
-[صفحه محصول](https://play.google.com/store/apps/details?id=co.me3app.me3&hl=en_US) · [مرجع تکمیلی](https://www.we3app.com/tribes/)
+### Decision rule
 
-### Noobly
-
-- **سازوکار چت:** چت مچ و لابی یافتن هم‌بازی
-- **قوت:** هدف مشخص، یعنی تشکیل تیم، هماهنگی را کوتاه می‌کند
-- **ریسک:** پس از پایان بازی ممکن است تعامل متوقف شود
-- **کاربرد برای VibeMatch:** پس از فعالیت، دعوت اختیاری برای دفعه بعد بدهید
-
-[صفحه محصول](https://play.google.com/store/apps/details?id=com.theedo.noobly&hl=en_US)
-
-### Meetup
-
-- **سازوکار چت:** گفتگوی شرکت‌کنندگان پیرامون رویداد
-- **قوت:** زمان، مکان و هدف از قبل معلوم است
-- **ریسک:** پس از رویداد ممکن است جمع پراکنده شود
-- **کاربرد برای VibeMatch:** پیشنهاد پیگیری فقط با رضایت دو طرف نمایش داده شود
-
-[صفحه محصول](https://play.google.com/store/apps/details?id=com.meetup&hl=en_US) · [مرجع تکمیلی](https://help.meetup.com/hc/en-us/articles/48377254200589-Joining-event-chats-and-third-party-messaging-on-Meetup)
-
-### Discord
-
-- **سازوکار چت:** پیام خصوصی، کانال، رشته، درخواست پیام و فیلتر اسپم
-- **قوت:** درخواست ناشناس از صندوق اصلی جدا می‌شود
-- **ریسک:** انبوه اعلان‌ها تمرکز را کم می‌کند
-- **کاربرد برای VibeMatch:** اعلان پیش‌فرض را به پاسخ مستقیم محدود کنید
-
-[صفحه محصول](https://play.google.com/store/apps/details?id=com.discord&hl=en_US) · [مرجع تکمیلی](https://support.discord.com/hc/en-us/articles/7924992471191-Message-Requests)
-
-### Pinterest
-
-- **سازوکار چت:** ارسال پین در پیام و همکاری روی برد
-- **قوت:** تصویر جای توضیح اولیه طولانی را می‌گیرد
-- **ریسک:** ارسال یک‌طرفه محتوا ممکن است بی‌پاسخ بماند
-- **کاربرد برای VibeMatch:** روی کارت گزینه «یکی هم من پیشنهاد می‌دهم» بگذارید
-
-[صفحه محصول](https://play.google.com/store/apps/details?id=com.pinterest&hl=en_US) · [مرجع تکمیلی](https://help.pinterest.com/en/article/send-messages)
-
-### Musicboard
-
-- **سازوکار چت:** پیام مستقیم و گروه در کنار نقد عمومی
-- **قوت:** بحث عمومی می‌تواند نقطه شروع گفتگوی خصوصی باشد
-- **ریسک:** نقد پرمخاطب ممکن است پیام ناخواسته جذب کند
-- **کاربرد برای VibeMatch:** درخواست پیام را با نام نقد مبدأ نشان دهید
-
-[صفحه محصول](https://play.google.com/store/apps/details?id=com.musicboard&hl=en_US) · [مرجع تکمیلی](https://musicboard.app/privacy)
-
-### Spotify
-
-- **سازوکار چت:** پیام در نسخه موبایل واجد شرایط؛ خود Blend چت نیست
-- **قوت:** موسیقی ارسالی موضوع مشخص گفتگو است
-- **ریسک:** پذیرش دعوت پلی‌لیست به معنی تمایل به چت نیست
-- **کاربرد برای VibeMatch:** رضایت برای همکاری و پیام را جدا بگیرید
-
-[صفحه محصول](https://play.google.com/store/apps/details?id=com.spotify.music&hl=en_US) · [مرجع تکمیلی](https://newsroom.spotify.com/2025-08-26/introducing-messages-an-easier-way-to-share-what-you-love-on-spotify/)
-
-### Strava
-
-- **سازوکار چت:** پیام فردی و گروهی در کنار تشویق و کامنت
-- **قوت:** تشویق ساده می‌تواند مقدمه هماهنگی تمرین باشد
-- **ریسک:** هماهنگی با غریبه ممکن است برنامه روزانه را آشکار کند
-- **کاربرد برای VibeMatch:** فقط بازه زمانی تقریبی و انتخابی نمایش دهید
-
-[صفحه محصول](https://play.google.com/store/apps/details?id=com.strava&hl=en_US) · [مرجع تکمیلی](https://support.strava.com/hc/en-us/articles/19255175017997-Messaging-on-Strava)
-
-## گروه دوم: بدون چت فوری در مسیر بررسی‌شده
-
-Letterboxd، Goodreads، Duolingo، Slowly، Last.fm، TasteDive
-
-### Letterboxd
-
-- **وضعیت و جایگزین چت:** بدون چت خصوصی متعارف؛ نقد، کامنت، لایک و دنبال‌کردن
-- **قوت:** نظر زیر یک فیلم به شناخت دیدگاه فرد کمک می‌کند
-- **ریسک:** عمومی بودن بحث برای موضوع شخصی مناسب نیست
-- **کاربرد برای VibeMatch:** پاسخ را به همان فیلم متصل کنید و کنترل نمایش بدهید
-
-[صفحه محصول](https://play.google.com/store/apps/details?id=com.letterboxd.letterboxd&hl=en_US) · [مرجع تکمیلی](https://letterboxd.com/about/)
-
-### Goodreads
-
-- **وضعیت و جایگزین چت:** طبق راهنمای فعلی پیام فردی ندارد؛ گروه، نقد و پیشنهاد کتاب جایگزین‌اند
-- **قوت:** پیشنهاد یک کتاب بدون نوشتن معرفی طولانی ممکن است
-- **ریسک:** بحث گروهی برای بازخورد خصوصی مناسب نیست
-- **کاربرد برای VibeMatch:** پاسخ‌های آماده «خوانده‌ام» و «به فهرستم اضافه شد» بدهید
-
-[صفحه محصول](https://play.google.com/store/apps/details?id=com.goodreads&hl=en_US) · [مرجع تکمیلی](https://help.goodreads.com/s/article/How-do-I-send-a-direct-message-to-another-Goodreads-member)
-
-### Duolingo
-
-- **وضعیت و جایگزین چت:** بدون چت آزاد متعارف بین دوستان؛ مأموریت، تشویق و پیشرفت مشترک
-- **قوت:** کاربر بدون نوشتن متن سهمی در موفقیت دیگری دارد
-- **ریسک:** اختلاف سطح فعالیت می‌تواند حس تعهد ناخواسته ایجاد کند
-- **کاربرد برای VibeMatch:** خروج بدون جریمه و هدف کوچک انتخابی بدهید
-
-[صفحه محصول](https://play.google.com/store/apps/details?id=com.duolingo&hl=en_US) · [مرجع تکمیلی](https://blog.duolingo.com/friends-quests/)
-
-### Slowly
-
-- **وضعیت و جایگزین چت:** پیام خصوصی دارد اما چت فوری نیست؛ نامه زمان‌دار جایگزین است
-- **قوت:** فرصت فکر کردن پیش از پاسخ وجود دارد
-- **ریسک:** هماهنگی سریع دشوار است
-- **کاربرد برای VibeMatch:** زمان تحویل روشن باشد و تأخیر اجباری را کپی نکنید
-
-[صفحه محصول](https://play.google.com/store/apps/details?id=com.slowlyapp&hl=en_US) · [مرجع تکمیلی](https://help.slowly.app/hc/en-us/articles/115001835772-When-will-my-penpal-receive-my-letter)
-
-### Last.fm
-
-- **وضعیت و جایگزین چت:** در مسیر بررسی‌شده اپ اندروید چت تأیید نشد؛ مقایسه سلیقه و نظر عمومی در وب
-- **قوت:** هنرمند مشترک دلیل مشخصی برای تعامل می‌دهد
-- **ریسک:** سابقه شنیدن همیشه بازتاب هویت مطلوب کاربر نیست
-- **کاربرد برای VibeMatch:** فقط موارد منتخب را در مقایسه عمومی بیاورید
-
-[صفحه محصول](https://play.google.com/store/apps/details?id=fm.last.android&hl=en_US) · [مرجع تکمیلی](https://www.last.fm/)
-
-### TasteDive
-
-- **وضعیت و جایگزین چت:** چت خصوصی تأیید نشد؛ کشف پیشنهاد و مرور فهرست‌ها مسیر جایگزین است
-- **قوت:** حتی بدون پاسخ دیگران ارزش فوری وجود دارد
-- **ریسک:** پیشنهاد الگوریتمی به‌تنهایی تعامل اجتماعی نیست
-- **کاربرد برای VibeMatch:** امکان ارسال پیشنهاد برای یک فرد با پاسخ اختیاری اضافه کنید
-
-[صفحه محصول](https://tastedive.com/)
-
-## تصمیم پیشنهادی برای نسخه اولیه
-
-**ابتدا پیشنهاد متقابل را بسنجید و چت را پس از رضایت دوطرفه در دسترس بگذارید.** برای نمونه، کاربر از روی یک فیلم مشترک، فیلم دیگری پیشنهاد می‌دهد. گیرنده می‌تواند آن را ذخیره کند، پیشنهاد متقابل بدهد یا درخواست گفتگو را بپذیرد. ذخیره یا لایک به‌تنهایی مجوز پیام خصوصی نیست.
-
-| مسئله | راهکار اولیه | نشانه‌ای که باید بررسی شود |
-|---|---|---|
-| کاربر نمی‌داند چه بگوید | نمایش اثر مشترک و یک پرسش قابل ویرایش | نسبت ارتباط‌هایی که پاسخ می‌گیرند |
-| ارتباط پس از یک واکنش تمام می‌شود | پیشنهاد متقابل یا فهرست مشترک | بازگشت همان دو نفر در روزی دیگر |
-| کاربر پیام ناخواسته می‌گیرد | یک درخواست معلق برای هر جفت، رد بی‌صدا، گزارش و مسدودسازی | گزارش و بلاک به ازای هر هزار درخواست |
-| هنوز فرد مناسبی پیدا نشده | فهرست شخصی و پیشنهاد محتوا | بازگشت کاربران بدون مچ در روز هفتم |
-
-### آزمایش پیشنهادی
-
-در نمونه اولیه، برای کاربران مشابه سه مسیر را مقایسه کنید: فقط پیشنهاد و پاسخ ساختاریافته؛ چت ساده پس از پذیرش؛ پیشنهاد متقابل همراه چت اختیاری و نمایش دلیل آشنایی. مجموعه پروفایل‌ها و قواعد ایمنی ثابت بماند.
-
-**معیار مشترک:** سهم جفت‌هایی که از کل جفت‌های معرفی‌شده، طی هفت روز در دو روز متفاوت تعامل دوطرفه دارند. در هر روز هر دو نفر باید پیام یا پاسخ معنادار مثل پیشنهاد متقابل فرستاده باشند. بازدید، ذخیره شخصی و لایک منفرد کافی نیست. برای دو نسخه چت‌دار، تداوم گفتگوی دوطرفه طی ۴۸ ساعت را جداگانه بسنجید.
-
-اگر چت فقط تعداد پیام‌ها را بالا برد ولی تعامل مجدد بهتر نشد یا گزارش مزاحمت بیشتر شد، توسعه پیام‌رسان کامل را عقب بیندازید. در هر سه مسیر، کنترل نمایش علایق، گزارش و مسدودسازی رایگان بمانند.
+Before enrollment, set the smallest worthwhile improvement, safety limits and required sample size using baseline data. Wait for complete observation windows. Compare the absolute difference in repeat interaction rates with a confidence interval. Expand chat only if the improvement is meaningful and safety remains acceptable. If results are inconclusive, keep the simpler flow and interview pairs who stopped after one swap.
